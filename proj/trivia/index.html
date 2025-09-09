@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <title>
+  Trivia Daily: A Web-Based Trivia Game · celia wang
+</title>
+  <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
+
+
+
+
+<meta name="author" content="Celia Wang">
+<meta name="description" content="
+
+  📌 Summary
+  
+    
+    Link to heading
+  
+
+Trivia Daily is a fast-paced web trivia game where users answer 5 fresh, AI-generated questions each day. The topics are fun and diverse, ranging from local culture like Los Angeles and Hong Kong to trending themes such as coffee. Built with a modern full-stack architecture and powered by Gemini 2.5, it supports both desktop and mobile browsers, encouraging friendly competition through streaks, points, and a leaderboard system.">
+<meta name="keywords" content="personal, projects, data">
+
+
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Trivia Daily: A Web-Based Trivia Game">
+  <meta name="twitter:description" content="📌 Summary Link to heading Trivia Daily is a fast-paced web trivia game where users answer 5 fresh, AI-generated questions each day. The topics are fun and diverse, ranging from local culture like Los Angeles and Hong Kong to trending themes such as coffee. Built with a modern full-stack architecture and powered by Gemini 2.5, it supports both desktop and mobile browsers, encouraging friendly competition through streaks, points, and a leaderboard system.">
+
+<meta property="og:url" content="http://localhost:1313/proj/trivia/">
+  <meta property="og:site_name" content="celia wang">
+  <meta property="og:title" content="Trivia Daily: A Web-Based Trivia Game">
+  <meta property="og:description" content="📌 Summary Link to heading Trivia Daily is a fast-paced web trivia game where users answer 5 fresh, AI-generated questions each day. The topics are fun and diverse, ranging from local culture like Los Angeles and Hong Kong to trending themes such as coffee. Built with a modern full-stack architecture and powered by Gemini 2.5, it supports both desktop and mobile browsers, encouraging friendly competition through streaks, points, and a leaderboard system.">
+  <meta property="og:locale" content="en">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="proj">
+    <meta property="article:published_time" content="2025-08-28T17:26:06-07:00">
+    <meta property="article:modified_time" content="2025-08-28T17:26:06-07:00">
+
+
+
+
+<link rel="canonical" href="http://localhost:1313/proj/trivia/">
+
+
+<link rel="preload" href="/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/fa-regular-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
+
+
+  
+  
+  <link rel="stylesheet" href="/css/coder.css" media="screen">
+
+
+
+
+
+
+  
+    
+    
+    <link rel="stylesheet" href="/css/coder-dark.css" media="screen">
+  
+
+
+
+ 
+
+
+
+
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg" sizes="any">
+<link rel="icon" type="image/png" href="/images/favicon-32x32.png" sizes="32x32">
+<link rel="icon" type="image/png" href="/images/favicon-16x16.png" sizes="16x16">
+
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+
+<link rel="manifest" href="/site.webmanifest">
+<link rel="mask-icon" href="/images/safari-pinned-tab.svg" color="#5bbad5">
+
+
+
+
+
+
+
+
+
+</head>
+
+
+
+
+
+
+<body class="preload-transitions colorscheme-auto">
+  
+<div class="float-container">
+    <a id="dark-mode-toggle" class="colorscheme-toggle">
+        <i class="fa-solid fa-adjust fa-fw" aria-hidden="true"></i>
+    </a>
+</div>
+
+
+  <main class="wrapper">
+    <nav class="navigation">
+  <section class="container">
+    
+    <a class="navigation-title" href="http://localhost:1313/">
+      celia wang
+    </a>
+    
+    
+      <input type="checkbox" id="menu-toggle" />
+      <label class="menu-button float-right" for="menu-toggle">
+        <i class="fa-solid fa-bars fa-fw" aria-hidden="true"></i>
+      </label>
+      <ul class="navigation-list">
+        
+          
+            <li class="navigation-item">
+              <a class="navigation-link " href="/about/">About</a>
+            </li>
+          
+            <li class="navigation-item">
+              <a class="navigation-link " href="/projects/">Projects</a>
+            </li>
+          
+            <li class="navigation-item">
+              <a class="navigation-link " href="/experiences/">Experiences</a>
+            </li>
+          
+            <li class="navigation-item">
+              <a class="navigation-link " href="/contact/">Contact me</a>
+            </li>
+          
+        
+        
+          
+          
+          
+            
+              
+                <li class="navigation-item menu-separator">
+                  <span>|</span>
+                </li>
+                
+              
+              <li class="navigation-item">
+                <a href="/zh/proj/trivia/">🇨🇳</a>
+              </li>
+            
+          
+        
+      </ul>
+    
+  </section>
+</nav>
+
+
+    <div class="content">
+      
+  <section class="container page">
+  <article>
+    <header>
+      <h1 class="title">
+        <a class="title-link" href="http://localhost:1313/proj/trivia/">
+          Trivia Daily: A Web-Based Trivia Game
+        </a>
+      </h1>
+    </header>
+
+    <hr>
+<h2 id="-summary">
+  📌 Summary
+  <a class="heading-link" href="#-summary">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h2>
+<p>Trivia Daily is a fast-paced web trivia game where users answer 5 fresh, AI-generated questions each day. The topics are fun and diverse, ranging from local culture like Los Angeles and Hong Kong to trending themes such as coffee. Built with a modern full-stack architecture and powered by Gemini 2.5, it supports both desktop and mobile browsers, encouraging friendly competition through streaks, points, and a leaderboard system.</p>
+<h2 id="-technologies-used">
+  💻 Technologies Used
+  <a class="heading-link" href="#-technologies-used">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h2>
+<ul>
+<li><strong>Frontend</strong>: React + Vite</li>
+<li><strong>Backend</strong>: Python + Flask</li>
+<li><strong>Database</strong>: MySQL (RDS)</li>
+<li><strong>AI Integration</strong>: Google Gemini 2.5 (LLM)</li>
+</ul>
+<h2 id="-about-this-project">
+  📖 About This Project
+  <a class="heading-link" href="#-about-this-project">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h2>
+<p>Trivia Daily combines education and entertainment in a dynamic, web-based trivia format. Users begin by entering a username and spinning a roulette wheel to randomly select a trivia category. Once selected, a daily quiz of 5 multiple-choice questions is fetched and displayed — each with a 30-second timer to keep the pace engaging.</p>
+<p>Scores are calculated based on both speed and correctness. To foster continued engagement, the game features:</p>
+<ul>
+<li>Streak tracking for consecutive wins</li>
+<li>An in-app store to unlock cosmetic upgrades and hints using earned points</li>
+<li>A real-time leaderboard to encourage friendly competition</li>
+<li>AI-powered content generation, with daily quiz topics and questions created using Google Gemini 2.5.</li>
+</ul>
+<p>The game is optimized for both desktop and mobile browsers, providing a seamless and interactive experience for players of all levels.</p>
+<p><strong>Key Features</strong>:</p>
+<ul>
+<li>Daily unique quizzes from Gemini</li>
+<li>Real-time score logging and ranking</li>
+<li>Topic roulette spinner for quiz themes</li>
+<li>Streak-based bonus scoring</li>
+<li>One play per day limit per user</li>
+<li>Shareable scores with social copy feature</li>
+</ul>
+<h2 id="-demo">
+  🎥 Demo
+  <a class="heading-link" href="#-demo">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h2>
+<style>
+.gif-hover {
+  position: relative;
+  display: inline-block;
+  max-width: 100%;
+}
+
+.gif-hover img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.gif-hover .hover-gif {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+  pointer-events: none;
+}
+
+.gif-hover:hover .hover-gif {
+  opacity: 1;
+}
+</style>
+<div class="gif-hover">
+  <img src="/images/logo1.png" alt="Static Preview">
+  <img class="hover-gif" src="/images/demo_trivia.gif" alt="Animated GIF">
+</div>
+<h2 id="-code">
+  🔗 Code
+  <a class="heading-link" href="#-code">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h2>
+<p><a href="https://github.com/W5-a11y/RC_Project3.git"  class="external-link" target="_blank" rel="noopener">View on GitHub</a></p>
+
+  </article>
+</section>
+
+  
+
+    </div>
+
+    <footer class="footer">
+  <section class="container">
+    ©
+    
+    2025
+     Celia Wang 
+    ·
+    
+    Powered by <a href="https://gohugo.io/" target="_blank" rel="noopener">Hugo</a> & <a href="https://github.com/luizdepra/hugo-coder/" target="_blank" rel="noopener">Coder</a>.
+    
+  </section>
+</footer>
+
+  </main>
+
+  
+
+  
+  
+  <script src="/js/coder.js"></script>
+  
+
+  
+
+  
+
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+</body>
+</html>

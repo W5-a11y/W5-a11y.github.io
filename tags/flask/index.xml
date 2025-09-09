@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Flask on celia wang</title>
+    <link>http://localhost:1313/tags/flask/</link>
+    <description>Recent content in Flask on celia wang</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Wed, 03 Sep 2025 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/flask/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Trivia Daily</title>
+      <link>http://localhost:1313/proj/trivia/</link>
+      <pubDate>Wed, 03 Sep 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/proj/trivia/</guid>
+      <description>A daily trivia web game with LLM-generated question bank, real-time leaderboard, and point-based streak system.</description>
+    </item>
+  </channel>
+</rss>

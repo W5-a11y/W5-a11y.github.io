@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <title>
+  Receipt Scanner &amp; Auto-Logger · celia wang
+</title>
+  <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
+
+
+
+
+<meta name="author" content="Celia Wang">
+<meta name="description" content="
+  📌 Summary
+  
+    
+    Link to heading
+  
+
+Receipt Scanner &amp; Auto-Logger is a full-stack automation tool designed to extract structured data from printed receipts and seamlessly log it into Google Sheets. It combines React Native, Python, and AI-based OCR (Pix2Text or Gemini Vision API) to streamline the workflow from image capture to cloud storage — minimizing manual data entry while maximizing efficiency and traceability.
+
+  💻 Technologies Used
+  
+    
+    Link to heading
+  
+
+
+Mobile UI: React Native &#43; Expo
+Image Preprocessing: Python (OpenCV &#43; Flask)
+OCR Engine: Pix2Text or Gemini Vision API
+Backend Logic: Python scripts for parsing and transformation
+Cloud Sync: Google Sheets API
+
+
+  📖 About This Project
+  
+    
+    Link to heading
+  
+
+The project automates the entire pipeline of receipt digitization and logging. The steps include:">
+<meta name="keywords" content="personal, projects, data">
+
+
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Receipt Scanner & Auto-Logger">
+  <meta name="twitter:description" content="📌 Summary Link to heading Receipt Scanner &amp; Auto-Logger is a full-stack automation tool designed to extract structured data from printed receipts and seamlessly log it into Google Sheets. It combines React Native, Python, and AI-based OCR (Pix2Text or Gemini Vision API) to streamline the workflow from image capture to cloud storage — minimizing manual data entry while maximizing efficiency and traceability.
+💻 Technologies Used Link to heading Mobile UI: React Native &#43; Expo Image Preprocessing: Python (OpenCV &#43; Flask) OCR Engine: Pix2Text or Gemini Vision API Backend Logic: Python scripts for parsing and transformation Cloud Sync: Google Sheets API 📖 About This Project Link to heading The project automates the entire pipeline of receipt digitization and logging. The steps include:">
+
+<meta property="og:url" content="http://localhost:1313/proj/ocr/">
+  <meta property="og:site_name" content="celia wang">
+  <meta property="og:title" content="Receipt Scanner & Auto-Logger">
+  <meta property="og:description" content="📌 Summary Link to heading Receipt Scanner &amp; Auto-Logger is a full-stack automation tool designed to extract structured data from printed receipts and seamlessly log it into Google Sheets. It combines React Native, Python, and AI-based OCR (Pix2Text or Gemini Vision API) to streamline the workflow from image capture to cloud storage — minimizing manual data entry while maximizing efficiency and traceability.
+💻 Technologies Used Link to heading Mobile UI: React Native &#43; Expo Image Preprocessing: Python (OpenCV &#43; Flask) OCR Engine: Pix2Text or Gemini Vision API Backend Logic: Python scripts for parsing and transformation Cloud Sync: Google Sheets API 📖 About This Project Link to heading The project automates the entire pipeline of receipt digitization and logging. The steps include:">
+  <meta property="og:locale" content="en">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="proj">
+    <meta property="article:published_time" content="2025-08-28T17:26:00-07:00">
+    <meta property="article:modified_time" content="2025-08-28T17:26:00-07:00">
+
+
+
+
+<link rel="canonical" href="http://localhost:1313/proj/ocr/">
+
+
+<link rel="preload" href="/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/fa-regular-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
+
+
+  
+  
+  <link rel="stylesheet" href="/css/coder.css" media="screen">
+
+
+
+
+
+
+  
+    
+    
+    <link rel="stylesheet" href="/css/coder-dark.css" media="screen">
+  
+
+
+
+ 
+
+
+
+
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg" sizes="any">
+<link rel="icon" type="image/png" href="/images/favicon-32x32.png" sizes="32x32">
+<link rel="icon" type="image/png" href="/images/favicon-16x16.png" sizes="16x16">
+
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+
+<link rel="manifest" href="/site.webmanifest">
+<link rel="mask-icon" href="/images/safari-pinned-tab.svg" color="#5bbad5">
+
+
+
+
+
+
+
+
+
+</head>
+
+
+
+
+
+
+<body class="preload-transitions colorscheme-auto">
+  
+<div class="float-container">
+    <a id="dark-mode-toggle" class="colorscheme-toggle">
+        <i class="fa-solid fa-adjust fa-fw" aria-hidden="true"></i>
+    </a>
+</div>
+
+
+  <main class="wrapper">
+    <nav class="navigation">
+  <section class="container">
+    
+    <a class="navigation-title" href="http://localhost:1313/">
+      celia wang
+    </a>
+    
+    
+      <input type="checkbox" id="menu-toggle" />
+      <label class="menu-button float-right" for="menu-toggle">
+        <i class="fa-solid fa-bars fa-fw" aria-hidden="true"></i>
+      </label>
+      <ul class="navigation-list">
+        
+          
+            <li class="navigation-item">
+              <a class="navigation-link " href="/about/">About</a>
+            </li>
+          
+            <li class="navigation-item">
+              <a class="navigation-link " href="/projects/">Projects</a>
+            </li>
+          
+            <li class="navigation-item">
+              <a class="navigation-link " href="/experiences/">Experiences</a>
+            </li>
+          
+            <li class="navigation-item">
+              <a class="navigation-link " href="/contact/">Contact me</a>
+            </li>
+          
+        
+        
+          
+          
+          
+            
+              
+                <li class="navigation-item menu-separator">
+                  <span>|</span>
+                </li>
+                
+              
+              <li class="navigation-item">
+                <a href="/zh/proj/ocr/">🇨🇳</a>
+              </li>
+            
+          
+        
+      </ul>
+    
+  </section>
+</nav>
+
+
+    <div class="content">
+      
+  <section class="container page">
+  <article>
+    <header>
+      <h1 class="title">
+        <a class="title-link" href="http://localhost:1313/proj/ocr/">
+          Receipt Scanner &amp; Auto-Logger
+        </a>
+      </h1>
+    </header>
+
+    <h2 id="-summary">
+  📌 Summary
+  <a class="heading-link" href="#-summary">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h2>
+<p>Receipt Scanner &amp; Auto-Logger is a full-stack automation tool designed to extract structured data from printed receipts and seamlessly log it into Google Sheets. It combines React Native, Python, and AI-based OCR (Pix2Text or Gemini Vision API) to streamline the workflow from image capture to cloud storage — minimizing manual data entry while maximizing efficiency and traceability.</p>
+<h2 id="-technologies-used">
+  💻 Technologies Used
+  <a class="heading-link" href="#-technologies-used">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h2>
+<ul>
+<li><strong>Mobile UI</strong>: React Native + Expo</li>
+<li><strong>Image Preprocessing</strong>: Python (OpenCV + Flask)</li>
+<li><strong>OCR Engine</strong>: Pix2Text or Gemini Vision API</li>
+<li><strong>Backend Logic</strong>: Python scripts for parsing and transformation</li>
+<li><strong>Cloud Sync</strong>: Google Sheets API</li>
+</ul>
+<h2 id="-about-this-project">
+  📖 About This Project
+  <a class="heading-link" href="#-about-this-project">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h2>
+<p>The project automates the entire pipeline of receipt digitization and logging. The steps include:</p>
+<ol>
+<li><strong>Image Capture</strong>: Snap a photo of a printed receipt via mobile app or upload a file.</li>
+<li><strong>Preprocessing</strong>: Automatically rotates, enhances, and cleans the image via a Flask-based OpenCV pipeline.</li>
+<li><strong>OCR Extraction</strong>: Applies either Pix2Text or Gemini Vision API to extract text into structured fields like date, merchant name, and total.</li>
+<li><strong>JSON Transformation</strong>: Transforms the OCR output into a consistent JSON format.</li>
+<li><strong>Google Sheets Upload</strong>: Automatically appends the structured data to a connected Google Sheets file.</li>
+<li><strong>Logging</strong>: Logs all activity for error tracing and repeatability.</li>
+</ol>
+<p><strong>Key Features</strong>:</p>
+<ul>
+<li>Dual OCR options (Pix2Text or Gemini Vision)</li>
+<li>Image cleanup with OpenCV preprocessing</li>
+<li>Mobile-friendly UI for seamless capture</li>
+<li>Auto-upload to Google Sheets with timestamped logs</li>
+<li>Modular codebase with environment separation for different OCR tools</li>
+</ul>
+<h2 id="-demo">
+  🎥 Demo
+  <a class="heading-link" href="#-demo">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h2>
+<p><em>Coming Soon</em></p>
+<!-- ## 🔗 Code  
+[View on GitHub](https://github.com/W5-a11y/Receipt-Scanner-Auto-Logger) -->
+  </article>
+</section>
+
+  
+
+    </div>
+
+    <footer class="footer">
+  <section class="container">
+    ©
+    
+    2025
+     Celia Wang 
+    ·
+    
+    Powered by <a href="https://gohugo.io/" target="_blank" rel="noopener">Hugo</a> & <a href="https://github.com/luizdepra/hugo-coder/" target="_blank" rel="noopener">Coder</a>.
+    
+  </section>
+</footer>
+
+  </main>
+
+  
+
+  
+  
+  <script src="/js/coder.js"></script>
+  
+
+  
+
+  
+
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+</body>
+</html>

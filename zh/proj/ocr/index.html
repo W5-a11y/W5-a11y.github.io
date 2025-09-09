@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="zh">
+
+<head>
+  <title>
+  OCR 发票识别与自动记录工具 · 王欣怡
+</title>
+  <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
+
+
+
+
+<meta name="author" content="王欣怡">
+<meta name="description" content="
+
+  📌 项目简介
+  
+    
+    Link to heading
+  
+
+本项目是一个端到端的自动化工具，旨在简化发票或收据等结构化纸质文档的处理流程。用户只需拍照或上传图像，系统即可自动预处理图像、执行 OCR（文字识别），提取出结构化的日期、商品、金额等信息，并将结果记录到 JSON 文件和 Google Sheets 表格中，大幅减少手动录入时间并提升数据准确性。
+
+  💻 技术栈与框架
+  
+    
+    Link to heading
+  
+
+
+移动端界面：React Native &#43; Expo（拍照与上传）
+预处理服务：Python Flask &#43; OpenCV（图像旋转、去噪、灰度化等）
+OCR 引擎：Pix2Text 或 Google Gemini Vision API
+后端逻辑：Python 脚本（解析文本并生成 JSON）
+云端同步：Google Sheets API（自动写入结构化数据）
+
+
+  📖 项目详情
+  
+    
+    Link to heading
+  
+
+Receipt Scanner &amp; Auto-Logger 主要目标是实现无缝、准确的结构化数据采集，核心功能包括：
+
+拍摄或上传发票图像
+图像预处理（旋转、灰度、阈值处理、裁剪等）
+OCR 提取文本内容
+自动结构化为 JSON 格式
+上传到 Google Sheets，便于团队或个人财务记录管理
+所有操作将记录日志，确保可追溯性
+
+主要功能亮点：">
+<meta name="keywords" content="个人项目, 数据, 软件工程">
+
+
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="OCR 发票识别与自动记录工具">
+  <meta name="twitter:description" content="📌 项目简介 Link to heading 本项目是一个端到端的自动化工具，旨在简化发票或收据等结构化纸质文档的处理流程。用户只需拍照或上传图像，系统即可自动预处理图像、执行 OCR（文字识别），提取出结构化的日期、商品、金额等信息，并将结果记录到 JSON 文件和 Google Sheets 表格中，大幅减少手动录入时间并提升数据准确性。
+💻 技术栈与框架 Link to heading 移动端界面：React Native &#43; Expo（拍照与上传） 预处理服务：Python Flask &#43; OpenCV（图像旋转、去噪、灰度化等） OCR 引擎：Pix2Text 或 Google Gemini Vision API 后端逻辑：Python 脚本（解析文本并生成 JSON） 云端同步：Google Sheets API（自动写入结构化数据） 📖 项目详情 Link to heading Receipt Scanner &amp; Auto-Logger 主要目标是实现无缝、准确的结构化数据采集，核心功能包括：
+拍摄或上传发票图像 图像预处理（旋转、灰度、阈值处理、裁剪等） OCR 提取文本内容 自动结构化为 JSON 格式 上传到 Google Sheets，便于团队或个人财务记录管理 所有操作将记录日志，确保可追溯性 主要功能亮点：">
+
+<meta property="og:url" content="http://www.example.com/zh/proj/ocr/">
+  <meta property="og:site_name" content="王欣怡">
+  <meta property="og:title" content="OCR 发票识别与自动记录工具">
+  <meta property="og:description" content="📌 项目简介 Link to heading 本项目是一个端到端的自动化工具，旨在简化发票或收据等结构化纸质文档的处理流程。用户只需拍照或上传图像，系统即可自动预处理图像、执行 OCR（文字识别），提取出结构化的日期、商品、金额等信息，并将结果记录到 JSON 文件和 Google Sheets 表格中，大幅减少手动录入时间并提升数据准确性。
+💻 技术栈与框架 Link to heading 移动端界面：React Native &#43; Expo（拍照与上传） 预处理服务：Python Flask &#43; OpenCV（图像旋转、去噪、灰度化等） OCR 引擎：Pix2Text 或 Google Gemini Vision API 后端逻辑：Python 脚本（解析文本并生成 JSON） 云端同步：Google Sheets API（自动写入结构化数据） 📖 项目详情 Link to heading Receipt Scanner &amp; Auto-Logger 主要目标是实现无缝、准确的结构化数据采集，核心功能包括：
+拍摄或上传发票图像 图像预处理（旋转、灰度、阈值处理、裁剪等） OCR 提取文本内容 自动结构化为 JSON 格式 上传到 Google Sheets，便于团队或个人财务记录管理 所有操作将记录日志，确保可追溯性 主要功能亮点：">
+  <meta property="og:locale" content="zh">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="proj">
+    <meta property="article:published_time" content="2025-08-28T19:10:00-07:00">
+    <meta property="article:modified_time" content="2025-08-28T19:10:00-07:00">
+
+
+
+
+<link rel="canonical" href="http://www.example.com/zh/proj/ocr/">
+
+
+<link rel="preload" href="/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/fa-regular-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
+
+
+  
+  
+  <link rel="stylesheet" href="/css/coder.min.6445a802b9389c9660e1b07b724dcf5718b1065ed2d71b4eeaf981cc7cc5fc46.css" integrity="sha256-ZEWoArk4nJZg4bB7ck3PVxixBl7S1xtO6vmBzHzF/EY=" crossorigin="anonymous" media="screen" />
+
+
+
+
+
+
+  
+    
+    
+    <link rel="stylesheet" href="/css/coder-dark.min.a00e6364bacbc8266ad1cc81230774a1397198f8cfb7bcba29b7d6fcb54ce57f.css" integrity="sha256-oA5jZLrLyCZq0cyBIwd0oTlxmPjPt7y6KbfW/LVM5X8=" crossorigin="anonymous" media="screen" />
+  
+
+
+
+ 
+
+
+
+
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg" sizes="any">
+<link rel="icon" type="image/png" href="/images/favicon-32x32.png" sizes="32x32">
+<link rel="icon" type="image/png" href="/images/favicon-16x16.png" sizes="16x16">
+
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+
+<link rel="manifest" href="/site.webmanifest">
+<link rel="mask-icon" href="/images/safari-pinned-tab.svg" color="#5bbad5">
+
+
+
+
+
+
+
+
+
+</head>
+
+
+
+
+
+
+<body class="preload-transitions colorscheme-auto">
+  
+<div class="float-container">
+    <a id="dark-mode-toggle" class="colorscheme-toggle">
+        <i class="fa-solid fa-adjust fa-fw" aria-hidden="true"></i>
+    </a>
+</div>
+
+
+  <main class="wrapper">
+    <nav class="navigation">
+  <section class="container">
+    
+    <a class="navigation-title" href="http://www.example.com/zh/">
+      王欣怡
+    </a>
+    
+    
+      <input type="checkbox" id="menu-toggle" />
+      <label class="menu-button float-right" for="menu-toggle">
+        <i class="fa-solid fa-bars fa-fw" aria-hidden="true"></i>
+      </label>
+      <ul class="navigation-list">
+        
+          
+            <li class="navigation-item">
+              <a class="navigation-link " href="/zh/about/">关于我</a>
+            </li>
+          
+            <li class="navigation-item">
+              <a class="navigation-link " href="/zh/projects/">项目</a>
+            </li>
+          
+            <li class="navigation-item">
+              <a class="navigation-link " href="/zh/projects/">经历</a>
+            </li>
+          
+            <li class="navigation-item">
+              <a class="navigation-link " href="/zh/contact/">联系我</a>
+            </li>
+          
+        
+        
+          
+          
+          
+            
+          
+            
+              
+                <li class="navigation-item menu-separator">
+                  <span>|</span>
+                </li>
+                
+              
+              <li class="navigation-item">
+                <a href="/">🇺🇸</a>
+              </li>
+            
+          
+        
+      </ul>
+    
+  </section>
+</nav>
+
+
+    <div class="content">
+      
+  <section class="container page">
+  <article>
+    <header>
+      <h1 class="title">
+        <a class="title-link" href="http://www.example.com/zh/proj/ocr/">
+          OCR 发票识别与自动记录工具
+        </a>
+      </h1>
+    </header>
+
+    <hr>
+<h2 id="-项目简介">
+  📌 项目简介
+  <a class="heading-link" href="#-%e9%a1%b9%e7%9b%ae%e7%ae%80%e4%bb%8b">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h2>
+<p>本项目是一个端到端的自动化工具，旨在简化发票或收据等结构化纸质文档的处理流程。用户只需拍照或上传图像，系统即可自动预处理图像、执行 OCR（文字识别），提取出结构化的日期、商品、金额等信息，并将结果记录到 JSON 文件和 Google Sheets 表格中，大幅减少手动录入时间并提升数据准确性。</p>
+<h2 id="-技术栈与框架">
+  💻 技术栈与框架
+  <a class="heading-link" href="#-%e6%8a%80%e6%9c%af%e6%a0%88%e4%b8%8e%e6%a1%86%e6%9e%b6">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h2>
+<ul>
+<li><strong>移动端界面</strong>：React Native + Expo（拍照与上传）</li>
+<li><strong>预处理服务</strong>：Python Flask + OpenCV（图像旋转、去噪、灰度化等）</li>
+<li><strong>OCR 引擎</strong>：Pix2Text 或 Google Gemini Vision API</li>
+<li><strong>后端逻辑</strong>：Python 脚本（解析文本并生成 JSON）</li>
+<li><strong>云端同步</strong>：Google Sheets API（自动写入结构化数据）</li>
+</ul>
+<h2 id="-项目详情">
+  📖 项目详情
+  <a class="heading-link" href="#-%e9%a1%b9%e7%9b%ae%e8%af%a6%e6%83%85">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h2>
+<p>Receipt Scanner &amp; Auto-Logger 主要目标是实现无缝、准确的结构化数据采集，核心功能包括：</p>
+<ul>
+<li>拍摄或上传发票图像</li>
+<li>图像预处理（旋转、灰度、阈值处理、裁剪等）</li>
+<li>OCR 提取文本内容</li>
+<li>自动结构化为 JSON 格式</li>
+<li>上传到 Google Sheets，便于团队或个人财务记录管理</li>
+<li>所有操作将记录日志，确保可追溯性</li>
+</ul>
+<p><strong>主要功能亮点</strong>：</p>
+<ul>
+<li>支持 Pix2Text 与 Gemini Vision OCR 引擎，适配不同精度需求</li>
+<li>使用 Flask 实现图像上传与处理 API</li>
+<li>自动识别并提取日期、商品名与金额</li>
+<li>一键上传至 Google 表格</li>
+<li>支持桌面和手机端协同操作</li>
+<li>模块化设计，易于扩展和维护</li>
+</ul>
+<h2 id="-示例运行流程">
+  🧪 示例运行流程
+  <a class="heading-link" href="#-%e7%a4%ba%e4%be%8b%e8%bf%90%e8%a1%8c%e6%b5%81%e7%a8%8b">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h2>
+<p><strong>方式一：使用 Pix2Text（推荐处理 PDF）</strong></p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">python main.py
+</span></span></code></pre></div>
+  </article>
+</section>
+
+  
+
+    </div>
+
+    <footer class="footer">
+  <section class="container">
+    ©
+    
+    2025
+     王欣怡 
+    ·
+    
+    Powered by <a href="https://gohugo.io/" target="_blank" rel="noopener">Hugo</a> & <a href="https://github.com/luizdepra/hugo-coder/" target="_blank" rel="noopener">Coder</a>.
+    
+  </section>
+</footer>
+
+  </main>
+
+  
+
+  
+  
+  <script src="/js/coder.min.6ae284be93d2d19dad1f02b0039508d9aab3180a12a06dcc71b0b0ef7825a317.js" integrity="sha256-auKEvpPS0Z2tHwKwA5UI2aqzGAoSoG3McbCw73gloxc="></script>
+  
+
+  
+
+  
+
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+</body>
+</html>

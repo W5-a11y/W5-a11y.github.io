@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <title>
+  LConnect: Wildfire Detection Tool · celia wang
+</title>
+  <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
+
+
+
+
+<meta name="author" content="Celia Wang">
+<meta name="description" content="
+
+  📌 Summary
+  
+    
+    Link to heading
+  
+
+LConnect is a lightweight Python application that automates wildfire detection by monitoring FTP-hosted camera feeds, submitting new snapshots to the LookOut API, and logging results in real time. Featuring a simple GUI built with Tkinter, it supports camera configuration, scheduling, and result tracking, enabling efficient monitoring for field operators and safety teams.">
+<meta name="keywords" content="personal, projects, data">
+
+
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="LConnect: Wildfire Detection Tool">
+  <meta name="twitter:description" content="📌 Summary Link to heading LConnect is a lightweight Python application that automates wildfire detection by monitoring FTP-hosted camera feeds, submitting new snapshots to the LookOut API, and logging results in real time. Featuring a simple GUI built with Tkinter, it supports camera configuration, scheduling, and result tracking, enabling efficient monitoring for field operators and safety teams.">
+
+<meta property="og:url" content="http://localhost:1313/proj/wildfire/">
+  <meta property="og:site_name" content="celia wang">
+  <meta property="og:title" content="LConnect: Wildfire Detection Tool">
+  <meta property="og:description" content="📌 Summary Link to heading LConnect is a lightweight Python application that automates wildfire detection by monitoring FTP-hosted camera feeds, submitting new snapshots to the LookOut API, and logging results in real time. Featuring a simple GUI built with Tkinter, it supports camera configuration, scheduling, and result tracking, enabling efficient monitoring for field operators and safety teams.">
+  <meta property="og:locale" content="en">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="proj">
+    <meta property="article:published_time" content="2025-08-28T17:25:45-07:00">
+    <meta property="article:modified_time" content="2025-08-28T17:25:45-07:00">
+
+
+
+
+<link rel="canonical" href="http://localhost:1313/proj/wildfire/">
+
+
+<link rel="preload" href="/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/fa-regular-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
+
+
+  
+  
+  <link rel="stylesheet" href="/css/coder.css" media="screen">
+
+
+
+
+
+
+  
+    
+    
+    <link rel="stylesheet" href="/css/coder-dark.css" media="screen">
+  
+
+
+
+ 
+
+
+
+
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg" sizes="any">
+<link rel="icon" type="image/png" href="/images/favicon-32x32.png" sizes="32x32">
+<link rel="icon" type="image/png" href="/images/favicon-16x16.png" sizes="16x16">
+
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+
+<link rel="manifest" href="/site.webmanifest">
+<link rel="mask-icon" href="/images/safari-pinned-tab.svg" color="#5bbad5">
+
+
+
+
+
+
+
+
+
+</head>
+
+
+
+
+
+
+<body class="preload-transitions colorscheme-auto">
+  
+<div class="float-container">
+    <a id="dark-mode-toggle" class="colorscheme-toggle">
+        <i class="fa-solid fa-adjust fa-fw" aria-hidden="true"></i>
+    </a>
+</div>
+
+
+  <main class="wrapper">
+    <nav class="navigation">
+  <section class="container">
+    
+    <a class="navigation-title" href="http://localhost:1313/">
+      celia wang
+    </a>
+    
+    
+      <input type="checkbox" id="menu-toggle" />
+      <label class="menu-button float-right" for="menu-toggle">
+        <i class="fa-solid fa-bars fa-fw" aria-hidden="true"></i>
+      </label>
+      <ul class="navigation-list">
+        
+          
+            <li class="navigation-item">
+              <a class="navigation-link " href="/about/">About</a>
+            </li>
+          
+            <li class="navigation-item">
+              <a class="navigation-link " href="/projects/">Projects</a>
+            </li>
+          
+            <li class="navigation-item">
+              <a class="navigation-link " href="/experiences/">Experiences</a>
+            </li>
+          
+            <li class="navigation-item">
+              <a class="navigation-link " href="/contact/">Contact me</a>
+            </li>
+          
+        
+        
+          
+          
+          
+            
+              
+                <li class="navigation-item menu-separator">
+                  <span>|</span>
+                </li>
+                
+              
+              <li class="navigation-item">
+                <a href="/zh/proj/wildfire/">🇨🇳</a>
+              </li>
+            
+          
+        
+      </ul>
+    
+  </section>
+</nav>
+
+
+    <div class="content">
+      
+  <section class="container page">
+  <article>
+    <header>
+      <h1 class="title">
+        <a class="title-link" href="http://localhost:1313/proj/wildfire/">
+          LConnect: Wildfire Detection Tool
+        </a>
+      </h1>
+    </header>
+
+    <style>
+.preview-container {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+  max-width: 800px;
+  margin-top: 1.5rem;
+}
+
+.preview-container img {
+  display: block;
+  width: 100%;
+  border-radius: 10px;
+}
+
+.gif-hover img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.project-section-subtitle {
+  font-size: 2 rem;   
+  font-weight: 300;
+  margin: 3rem 0 2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: #111;
+}
+
+</style>
+<h2 id="-summary">
+  📌 Summary
+  <a class="heading-link" href="#-summary">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h2>
+<p>LConnect is a lightweight Python application that automates wildfire detection by monitoring FTP-hosted camera feeds, submitting new snapshots to the LookOut API, and logging results in real time. Featuring a simple GUI built with Tkinter, it supports camera configuration, scheduling, and result tracking, enabling efficient monitoring for field operators and safety teams.</p>
+<!-- 
+## 👀 Preview
+
+<div class="preview-container">
+  <img src="/proj/wildfire/logo1.png" alt="LConnect preview image">
+  <img src="/proj/wildfire/demo.gif" class="hover-gif" alt="LConnect demo gif">
+</div> -->
+<h2 id="-about-this-project">
+  💡 About This Project
+  <a class="heading-link" href="#-about-this-project">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h2>
+<p>After launching the desktop app, users can configure camera polling intervals, define FTP folders, and connect to LookOut&rsquo;s fire detection API. New snapshots are automatically scanned, results logged, and positively flagged images saved in a separate folder.</p>
+<p>Key features:</p>
+<ul>
+<li>Real-time polling from FTP camera feeds</li>
+<li>Automatic detection with RoboticsCats LookOut API</li>
+<li>GUI-based configuration for snapshot frequency, endpoints, and output</li>
+<li>Auto-logging of detection results and errors</li>
+<li>Lightweight, Python-based, platform-portable design</li>
+</ul>
+<h2 id="-technologies-used">
+  💻 Technologies Used
+  <a class="heading-link" href="#-technologies-used">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h2>
+<ul>
+<li><strong>GUI</strong>: Python + Tkinter</li>
+<li><strong>Backend</strong>: Python (threading, subprocess), PowerShell</li>
+<li><strong>API Integration</strong>: HTTP requests to LookOut Fire Detection API</li>
+<li><strong>Automation Script</strong>: PowerShell (snapshot capture, API call, result logging)</li>
+<li><strong>Storage &amp; Logging</strong>: Local filesystem (CSV logs, image snapshots, JSON responses)</li>
+</ul>
+<h2 id="-wildfire-detection-system-architecture">
+  🏠 Wildfire Detection System Architecture
+  <a class="heading-link" href="#-wildfire-detection-system-architecture">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h2>
+<div class="gif-hover img">
+  <img src="/images/wildfire.jpg" alt="Static Preview">
+</div>
+<h2 class="project-section-subtitle">System Overview</h2>
+<div class="system-step">
+  <strong class="project-section-subtitle-alt"> Image Capture:</strong>
+  <span>AXIS cameras capture images at a recommended resolution of 1920x1080.</span>
+</div>
+<div class="system-step">
+  <strong class="project-section-subtitle-alt"> Data Transmission (HTTP POST):</strong>
+  <span>Each camera is configured to periodically upload images via HTTP POST to a unique Camera Endpoint URL, created in the LookOut customer portal. The HTTP request includes image data and triggers the analysis pipeline.</span>
+</div>
+<div class="system-step">
+  <strong class="project-section-subtitle-alt"> AI Detection on LookOut SaaS:</strong>
+  <span>LookOut processes the image using ML object classification models. Detection results are returned in the HTTP response body in JSON format with:
+    <ul>
+      <li>Bounding box coordinates</li>
+      <li>Confidence scores</li>
+    </ul>
+  </span>
+</div>
+
+  </article>
+</section>
+
+  
+
+    </div>
+
+    <footer class="footer">
+  <section class="container">
+    ©
+    
+    2025
+     Celia Wang 
+    ·
+    
+    Powered by <a href="https://gohugo.io/" target="_blank" rel="noopener">Hugo</a> & <a href="https://github.com/luizdepra/hugo-coder/" target="_blank" rel="noopener">Coder</a>.
+    
+  </section>
+</footer>
+
+  </main>
+
+  
+
+  
+  
+  <script src="/js/coder.js"></script>
+  
+
+  
+
+  
+
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+</body>
+</html>

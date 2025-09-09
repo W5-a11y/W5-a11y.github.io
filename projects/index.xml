@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Projects on celia wang</title>
+    <link>http://localhost:1313/projects/</link>
+    <description>Recent content in Projects on celia wang</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Wed, 27 Aug 2025 17:17:26 -0700</lastBuildDate>
+    <atom:link href="http://localhost:1313/projects/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Projects</title>
+      <link>http://localhost:1313/projects/projects/</link>
+      <pubDate>Wed, 27 Aug 2025 17:17:26 -0700</pubDate>
+      <guid>http://localhost:1313/projects/projects/</guid>
+      <description>&lt;hr&gt;&#xA;&lt;style&gt;&#xA;.project-list {&#xA;  max-width: 800px;&#xA;  margin: 2rem auto;&#xA;  padding: 1rem;&#xA;}&#xA;&#xA;.project-card {&#xA;  background: #fff;&#xA;  border-radius: 8px;&#xA;  padding: 1.5rem;&#xA;  margin-bottom: 1.5rem;&#xA;  box-shadow: 0 2px 6px rgba(0,0,0,0.05);&#xA;  transition: transform 0.15s ease;&#xA;  &#xA;  &amp;:hover {&#xA;    transform: translateY(-2px);&#xA;  }&#xA;&#xA;  .project-link {&#xA;    text-decoration: none;&#xA;    color: inherit;&#xA;  }&#xA;&#xA;  .project-title {&#xA;    font-size: 1.7rem;&#xA;    font-weight: 700;&#xA;    margin: 0 0 0.4rem;&#xA;  }&#xA;&#xA;  .project-summary {&#xA;    font-size: 0.95rem;&#xA;    color: #555;&#xA;    margin-bottom: 0.6rem;&#xA;  }&#xA;&#xA;  .project-meta {&#xA;    font-size: 0.8rem;&#xA;    color: #999;&#xA;  }&#xA;}&#xA;&#xA;@keyframes fadeInSlideUp {&#xA;  from {&#xA;    opacity: 0;&#xA;    transform: translateY(30px);&#xA;  }&#xA;  to {&#xA;    opacity: 1;&#xA;    transform: translateY(0);&#xA;  }&#xA;}&#xA;&#xA;.project-card {&#xA;  animation: fadeInSlideUp 1.0s ease-out;&#xA;  animation-fill-mode: both;&#xA;}&#xA;&lt;/style&gt;&#xA;&lt;h2 class=&#34;project-section-title&#34;&gt;🎓 School Projects&lt;/h2&gt;&#xA;&lt;div class=&#34;project-card&#34;&gt;&#xA;  &lt;div class=&#34;project-title&#34;&gt;&lt;a href=&#34;https://yourdemo.com/cs61b&#34; target=&#34;_blank&#34;&gt;CS61B: Data Structures - TileTrek: A Procedural Adventure&lt;/a&gt;&lt;/div&gt;&#xA;  &lt;div class=&#34;project-links&#34;&gt;&#xA;    &lt;a href=&#34;https://yourdemo.com/cs61b&#34; target=&#34;_blank&#34;&gt;🔗 Demo&lt;/a&gt;&#xA;    &lt;a href=&#34;https://github.com/yourusername/cs61b-deque&#34; target=&#34;_blank&#34;&gt;💻 Code&lt;/a&gt;&#xA;  &lt;/div&gt;&#xA;&lt;/div&gt;&#xA;&lt;div class=&#34;project-card&#34;&gt;&#xA;  &lt;div class=&#34;project-title&#34;&gt;Data 100: Housing Price Prediction&lt;/div&gt;&#xA;  &lt;p&gt;Linear regression model with custom feature engineering to predict housing prices in Cook County.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
