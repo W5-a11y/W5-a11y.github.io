@@ -2,10 +2,10 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Series on 王欣怡</title>
-    <link>http://www.example.com/zh/series/</link>
+    <link>https://W5-a11y.github.io/zh/series/</link>
     <description>Recent content in Series on 王欣怡</description>
     <generator>Hugo</generator>
     <language>zh</language>
-    <atom:link href="http://www.example.com/zh/series/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://W5-a11y.github.io/zh/series/index.xml" rel="self" type="application/rss+xml" />
   </channel>
 </rss>

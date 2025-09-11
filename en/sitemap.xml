@@ -2,104 +2,104 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://www.example.com/</loc>
+    <loc>https://W5-a11y.github.io/</loc>
     <lastmod>2025-08-28T17:26:06-07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh"
-                href="http://www.example.com/zh/"
+                href="https://W5-a11y.github.io/zh/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://www.example.com/"
+                href="https://W5-a11y.github.io/"
                 />
   </url><url>
-    <loc>http://www.example.com/proj/tile/</loc>
+    <loc>https://W5-a11y.github.io/proj/tile/</loc>
     <lastmod>2025-08-28T17:26:06-07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh"
-                href="http://www.example.com/zh/proj/tile/"
+                href="https://W5-a11y.github.io/zh/proj/tile/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://www.example.com/proj/tile/"
+                href="https://W5-a11y.github.io/proj/tile/"
                 />
   </url><url>
-    <loc>http://www.example.com/proj/</loc>
+    <loc>https://W5-a11y.github.io/proj/</loc>
     <lastmod>2025-08-28T17:26:06-07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh"
-                href="http://www.example.com/zh/proj/"
+                href="https://W5-a11y.github.io/zh/proj/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://www.example.com/proj/"
+                href="https://W5-a11y.github.io/proj/"
                 />
   </url><url>
-    <loc>http://www.example.com/projects/</loc>
+    <loc>https://W5-a11y.github.io/projects/</loc>
     <lastmod>2025-08-27T17:17:26-07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh"
-                href="http://www.example.com/zh/projects/"
+                href="https://W5-a11y.github.io/zh/projects/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://www.example.com/projects/"
+                href="https://W5-a11y.github.io/projects/"
                 />
   </url><url>
-    <loc>http://www.example.com/authors/</loc>
+    <loc>https://W5-a11y.github.io/authors/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh"
-                href="http://www.example.com/zh/authors/"
+                href="https://W5-a11y.github.io/zh/authors/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://www.example.com/authors/"
+                href="https://W5-a11y.github.io/authors/"
                 />
   </url><url>
-    <loc>http://www.example.com/categories/</loc>
+    <loc>https://W5-a11y.github.io/categories/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh"
-                href="http://www.example.com/zh/categories/"
+                href="https://W5-a11y.github.io/zh/categories/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://www.example.com/categories/"
+                href="https://W5-a11y.github.io/categories/"
                 />
   </url><url>
-    <loc>http://www.example.com/series/</loc>
+    <loc>https://W5-a11y.github.io/series/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh"
-                href="http://www.example.com/zh/series/"
+                href="https://W5-a11y.github.io/zh/series/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://www.example.com/series/"
+                href="https://W5-a11y.github.io/series/"
                 />
   </url><url>
-    <loc>http://www.example.com/tags/</loc>
+    <loc>https://W5-a11y.github.io/tags/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh"
-                href="http://www.example.com/zh/tags/"
+                href="https://W5-a11y.github.io/zh/tags/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://www.example.com/tags/"
+                href="https://W5-a11y.github.io/tags/"
                 />
   </url>
 </urlset>
