@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+<head>
   <title>
-  Tile · celia wang
+  CS61B: Procedural World Generator · celia wang
 </title>
   <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -13,29 +13,61 @@
 
 
 <meta name="author" content="Celia Wang">
-<meta name="description" content="Celia Wang&#39;s personal website">
+<meta name="description" content="
+
+  📌 Summary
+  
+    
+    Link to heading
+  
+
+This project, developed in Java as part of UC Berkeley’s CS61B course, implements a 2D tile-based procedural world generator. Inspired by classic dungeon crawlers, the system creates a new map each time it runs, complete with randomly sized and positioned rooms connected by hallways, an interactive avatar, and persistent save/load functionality.
+
+  💻 Technologies Used
+  
+    
+    Link to heading
+  
+
+
+Language: Java
+Rendering Engine: Custom TETile &#43; TERenderer (CS61B-provided)
+Design Principles: Object-Oriented Programming (OOP), Modular Design
+Persistence: Serialization for Save/Load
+UI: Terminal-based input &#43; HUD
+
+
+  📖 About This Project
+  
+    
+    Link to heading
+  
+
+The project was broken into two major phases:">
 <meta name="keywords" content="personal, projects, data">
 
 
 
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Tile">
-  <meta name="twitter:description" content="Celia Wang&#39;s personal website">
+  <meta name="twitter:title" content="CS61B: Procedural World Generator">
+  <meta name="twitter:description" content="📌 Summary Link to heading This project, developed in Java as part of UC Berkeley’s CS61B course, implements a 2D tile-based procedural world generator. Inspired by classic dungeon crawlers, the system creates a new map each time it runs, complete with randomly sized and positioned rooms connected by hallways, an interactive avatar, and persistent save/load functionality.
+💻 Technologies Used Link to heading Language: Java Rendering Engine: Custom TETile &#43; TERenderer (CS61B-provided) Design Principles: Object-Oriented Programming (OOP), Modular Design Persistence: Serialization for Save/Load UI: Terminal-based input &#43; HUD 📖 About This Project Link to heading The project was broken into two major phases:">
 
-<meta property="og:url" content="http://localhost:1313/proj/tile/">
+<meta property="og:url" content="http://www.example.com/proj/tile/">
   <meta property="og:site_name" content="celia wang">
-  <meta property="og:title" content="Tile">
-  <meta property="og:description" content="Celia Wang&#39;s personal website">
+  <meta property="og:title" content="CS61B: Procedural World Generator">
+  <meta property="og:description" content="📌 Summary Link to heading This project, developed in Java as part of UC Berkeley’s CS61B course, implements a 2D tile-based procedural world generator. Inspired by classic dungeon crawlers, the system creates a new map each time it runs, complete with randomly sized and positioned rooms connected by hallways, an interactive avatar, and persistent save/load functionality.
+💻 Technologies Used Link to heading Language: Java Rendering Engine: Custom TETile &#43; TERenderer (CS61B-provided) Design Principles: Object-Oriented Programming (OOP), Modular Design Persistence: Serialization for Save/Load UI: Terminal-based input &#43; HUD 📖 About This Project Link to heading The project was broken into two major phases:">
   <meta property="og:locale" content="en">
   <meta property="og:type" content="article">
     <meta property="article:section" content="proj">
-    <meta property="article:published_time" content="2025-08-28T17:29:14-07:00">
-    <meta property="article:modified_time" content="2025-08-28T17:29:14-07:00">
+    <meta property="article:published_time" content="2025-08-28T17:26:06-07:00">
+    <meta property="article:modified_time" content="2025-08-28T17:26:06-07:00">
 
 
 
 
-<link rel="canonical" href="http://localhost:1313/proj/tile/">
+<link rel="canonical" href="http://www.example.com/proj/tile/">
 
 
 <link rel="preload" href="/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin>
@@ -45,7 +77,7 @@
 
   
   
-  <link rel="stylesheet" href="/css/coder.css" media="screen">
+  <link rel="stylesheet" href="/css/coder.min.6445a802b9389c9660e1b07b724dcf5718b1065ed2d71b4eeaf981cc7cc5fc46.css" integrity="sha256-ZEWoArk4nJZg4bB7ck3PVxixBl7S1xtO6vmBzHzF/EY=" crossorigin="anonymous" media="screen" />
 
 
 
@@ -55,7 +87,7 @@
   
     
     
-    <link rel="stylesheet" href="/css/coder-dark.css" media="screen">
+    <link rel="stylesheet" href="/css/coder-dark.min.a00e6364bacbc8266ad1cc81230774a1397198f8cfb7bcba29b7d6fcb54ce57f.css" integrity="sha256-oA5jZLrLyCZq0cyBIwd0oTlxmPjPt7y6KbfW/LVM5X8=" crossorigin="anonymous" media="screen" />
   
 
 
@@ -103,7 +135,7 @@
     <nav class="navigation">
   <section class="container">
     
-    <a class="navigation-title" href="http://localhost:1313/">
+    <a class="navigation-title" href="http://www.example.com/">
       celia wang
     </a>
     
@@ -136,10 +168,8 @@
                 
               
               <li class="navigation-item">
-                <a href="/zh/">🇨🇳</a>
+                <a href="/zh/proj/tile/">🇨🇳</a>
               </li>
-            
-          
             
           
         
@@ -155,13 +185,69 @@
   <article>
     <header>
       <h1 class="title">
-        <a class="title-link" href="http://localhost:1313/proj/tile/">
-          Tile
+        <a class="title-link" href="http://www.example.com/proj/tile/">
+          CS61B: Procedural World Generator
         </a>
       </h1>
     </header>
 
-    
+    <hr>
+<h2 id="-summary">
+  📌 Summary
+  <a class="heading-link" href="#-summary">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h2>
+<p>This project, developed in Java as part of UC Berkeley’s CS61B course, implements a <strong>2D tile-based procedural world generator</strong>. Inspired by classic dungeon crawlers, the system creates a new map each time it runs, complete with randomly sized and positioned rooms connected by hallways, an interactive avatar, and persistent save/load functionality.</p>
+<h2 id="-technologies-used">
+  💻 Technologies Used
+  <a class="heading-link" href="#-technologies-used">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h2>
+<ul>
+<li><strong>Language</strong>: Java</li>
+<li><strong>Rendering Engine</strong>: Custom TETile + TERenderer (CS61B-provided)</li>
+<li><strong>Design Principles</strong>: Object-Oriented Programming (OOP), Modular Design</li>
+<li><strong>Persistence</strong>: Serialization for Save/Load</li>
+<li><strong>UI</strong>: Terminal-based input + HUD</li>
+</ul>
+<h2 id="-about-this-project">
+  📖 About This Project
+  <a class="heading-link" href="#-about-this-project">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h2>
+<p>The project was broken into two major phases:</p>
+<ul>
+<li>
+<p><strong>3A: Static World Generation</strong><br>
+Implemented a randomized map generator using rectangle room placement, hallway connection logic, and wall rendering. Each run produces a unique dungeon layout based on a user-provided seed.</p>
+</li>
+<li>
+<p><strong>3B: Interactive Game Engine</strong><br>
+Built an interactive interface for user control via keyboard input. Added an avatar that moves through the map, lighting up the area around them, with support for:</p>
+<ul>
+<li>Real-time movement (<code>WASD</code>)</li>
+<li>Save and load using string input commands</li>
+<li>HUD display for tile info</li>
+<li>Ambition features: light radius, menu UI, and theme-based tiles</li>
+</ul>
+</li>
+</ul>
+<p><strong>Key Features</strong>:</p>
+<ul>
+<li>Fully procedural generation from seed</li>
+<li>Prevents overlapping room placement</li>
+<li>Deterministic rendering using same seed</li>
+<li>Hallway generation using Manhattan routing</li>
+<li>Avatar interaction with fog of war effect</li>
+<li>Custom object-oriented class design: <code>World</code>, <code>Room</code>, <code>Main</code>, <code>Hallway</code>, <code>LightSource</code></li>
+</ul>
+
   </article>
 </section>
 
@@ -188,7 +274,7 @@
 
   
   
-  <script src="/js/coder.js"></script>
+  <script src="/js/coder.min.6ae284be93d2d19dad1f02b0039508d9aab3180a12a06dcc71b0b0ef7825a317.js" integrity="sha256-auKEvpPS0Z2tHwKwA5UI2aqzGAoSoG3McbCw73gloxc="></script>
   
 
   

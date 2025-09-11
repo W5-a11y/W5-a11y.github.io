@@ -3,7 +3,7 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>http://www.example.com/</loc>
-    <lastmod>2025-08-28T17:29:14-07:00</lastmod>
+    <lastmod>2025-08-28T17:26:06-07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh"
@@ -15,8 +15,21 @@
                 href="http://www.example.com/"
                 />
   </url><url>
+    <loc>http://www.example.com/proj/tile/</loc>
+    <lastmod>2025-08-28T17:26:06-07:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="http://www.example.com/zh/proj/tile/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://www.example.com/proj/tile/"
+                />
+  </url><url>
     <loc>http://www.example.com/proj/</loc>
-    <lastmod>2025-08-28T17:29:14-07:00</lastmod>
+    <lastmod>2025-08-28T17:26:06-07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh"

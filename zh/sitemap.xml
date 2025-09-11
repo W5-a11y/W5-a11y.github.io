@@ -31,6 +31,19 @@
     <loc>http://www.example.com/zh/proj/ocr/</loc>
     <lastmod>2025-08-28T19:10:00-07:00</lastmod>
   </url><url>
+    <loc>http://www.example.com/zh/proj/tile/</loc>
+    <lastmod>2025-08-28T17:26:06-07:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://www.example.com/proj/tile/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh"
+                href="http://www.example.com/zh/proj/tile/"
+                />
+  </url><url>
     <loc>http://www.example.com/zh/projects/</loc>
     <lastmod>2025-08-27T17:17:26-07:00</lastmod>
     <xhtml:link
